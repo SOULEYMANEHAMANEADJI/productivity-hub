@@ -1,0 +1,17 @@
+# Code owners pour Productivity Hub
+# https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Tous les fichiers
+* @SOULEYMANEHAMANEADJI
+
+# Configuration et workflows
+/.github/ @SOULEYMANEHAMANEADJI
+/package.json @SOULEYMANEHAMANEADJI
+/vite.config.js @SOULEYMANEHAMANEADJI
+/tailwind.config.js @SOULEYMANEHAMANEADJI
+
+# Documentation
+/README.md @SOULEYMANEHAMANEADJI
+/CONTRIBUTING.md @SOULEYMANEHAMANEADJI
+/DEPLOYMENT.md @SOULEYMANEHAMANEADJI
+
