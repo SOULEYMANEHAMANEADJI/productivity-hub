@@ -107,7 +107,8 @@ export const useHabitsStore = create((set, get) => {
         await habitsAPI.deleteHabit(id);
 
         const completions = get().completions;
-        const { [id]: removed, ...restCompletions } = completions;
+        // eslint-disable-next-line no-unused-vars
+        const { [id]: _removed, ...restCompletions } = completions;
 
         await habitsAPI.updateCompletions(restCompletions);
 

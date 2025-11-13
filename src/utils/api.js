@@ -61,7 +61,7 @@ async function checkServerAvailability() {
       lastCheckTime = Date.now();
       return false;
     })
-    .catch((error) => {
+    .catch((_error) => {
       clearTimeout(timeoutId);
       // Ignorer silencieusement les erreurs de connexion
       // Le navigateur affichera toujours l'erreur dans la console, c'est normal
@@ -183,7 +183,8 @@ export const pomodoroAPI = {
   getSettings: async () => {
     const data = await request('/pomodoroSettings');
     if (!data || data.length === 0) return null;
-    const { id, ...settings } = data[0];
+    // eslint-disable-next-line no-unused-vars
+    const { id: _id, ...settings } = data[0];
     return settings;
   },
   updateSettings: async (settings) => {
@@ -203,7 +204,8 @@ export const pomodoroAPI = {
   getCurrentSession: async () => {
     const data = await request('/pomodoroCurrentSession');
     if (!data || data.length === 0) return null;
-    const { id, ...session } = data[0];
+    // eslint-disable-next-line no-unused-vars
+    const { id: _id, ...session } = data[0];
     return session;
   },
   setCurrentSession: async (session) => {
@@ -250,7 +252,8 @@ export const todoAPI = {
   getColumns: async () => {
     const data = await request('/columns');
     if (!data || data.length === 0) return null;
-    const { id, ...columns } = data[0];
+    // eslint-disable-next-line no-unused-vars
+    const { id: _id, ...columns } = data[0];
     return columns;
   },
   updateColumns: async (columns) => {
@@ -270,7 +273,8 @@ export const todoAPI = {
   getFilter: async () => {
     const data = await request('/todoFilter');
     if (!data || data.length === 0) return null;
-    const { id, ...filter } = data[0];
+    // eslint-disable-next-line no-unused-vars
+    const { id: _id, ...filter } = data[0];
     return filter;
   },
   updateFilter: async (filter) => {
@@ -365,7 +369,8 @@ export const habitsAPI = {
   getCompletions: async () => {
     const data = await request('/habitCompletions');
     if (!data || data.length === 0) return {};
-    const { id, ...completions } = data[0];
+    // eslint-disable-next-line no-unused-vars
+    const { id: _id, ...completions } = data[0];
     return completions;
   },
   updateCompletions: async (completions) => {
@@ -402,7 +407,8 @@ export const timeTrackerAPI = {
   getActiveEntry: async () => {
     const data = await request('/timeActiveEntry');
     if (!data || data.length === 0) return null;
-    const { id, ...entry } = data[0];
+    // eslint-disable-next-line no-unused-vars
+    const { id: _id, ...entry } = data[0];
     return entry;
   },
   setActiveEntry: async (entry) => {

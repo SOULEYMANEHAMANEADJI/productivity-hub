@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef, useCallback } from 'react';
 import { Play, Pause, RotateCcw, SkipForward } from 'lucide-react';
 import { usePomodoroStore } from '../../store/usePomodoroStore';
 import { useAppStore } from '../../store/useAppStore';
@@ -35,25 +35,8 @@ export default function PomodoroTimer() {
     }
   }, [mode, settings, isRunning]);
   
-  // Timer principal
-  useEffect(() => {
-    if (isRunning && timeLeft > 0) {
-      intervalRef.current = setInterval(() => {
-        setTimeLeft((prev) => prev - 1);
-      }, 1000);
-    } else if (timeLeft === 0 && isRunning) {
-      handleTimerComplete();
-    }
-    
-    return () => {
-      if (intervalRef.current) {
-        clearInterval(intervalRef.current);
-      }
-    };
-  }, [isRunning, timeLeft]);
-  
   // Gestion de la complétion
-  const handleTimerComplete = async () => {
+  const handleTimerComplete = useCallback(async () => {
     setIsRunning(false);
     try {
       await completeSession();
@@ -111,7 +94,24 @@ export default function PomodoroTimer() {
     } else {
       handleModeChange(nextMode);
     }
-  };
+  }, [mode, settings, completeSession, getNextMode, addNotification, startSession, handleModeChange]);
+  
+  // Timer principal
+  useEffect(() => {
+    if (isRunning && timeLeft > 0) {
+      intervalRef.current = setInterval(() => {
+        setTimeLeft((prev) => prev - 1);
+      }, 1000);
+    } else if (timeLeft === 0 && isRunning) {
+      handleTimerComplete();
+    }
+    
+    return () => {
+      if (intervalRef.current) {
+        clearInterval(intervalRef.current);
+      }
+    };
+  }, [isRunning, timeLeft, handleTimerComplete]);
   
   const handleStart = async () => {
     if (!currentSession) {
@@ -148,7 +148,7 @@ export default function PomodoroTimer() {
     handleTimerComplete();
   };
   
-  const handleModeChange = async (newMode) => {
+  const handleModeChange = useCallback(async (newMode) => {
     setMode(newMode);
     setIsRunning(false);
     try {
@@ -162,7 +162,7 @@ export default function PomodoroTimer() {
         ? settings.shortBreak 
         : settings.longBreak;
     setTimeLeft(duration * 60);
-  };
+  }, [settings, cancelSession]);
   
   const formatTime = (seconds) => {
     const mins = Math.floor(seconds / 60);

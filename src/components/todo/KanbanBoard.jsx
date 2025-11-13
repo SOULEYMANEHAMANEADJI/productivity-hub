@@ -10,7 +10,6 @@ import {
 } from '@dnd-kit/core';
 import {
   sortableKeyboardCoordinates,
-  verticalListSortingStrategy,
 } from '@dnd-kit/sortable';
 import { useTodoStore } from '../../store/useTodoStore';
 import KanbanColumn from './KanbanColumn';
@@ -22,11 +21,9 @@ import { Plus, Filter } from 'lucide-react';
 
 export default function KanbanBoard() {
   const {
-    tasks,
     columns,
     filter,
     moveTask,
-    setFilter,
     getFilteredTasks,
   } = useTodoStore();
   
@@ -98,7 +95,7 @@ export default function KanbanBoard() {
     setActiveId(null);
   };
   
-  const handleAddTask = (columnId) => {
+  const handleAddTask = (_columnId) => {
     setEditingTask(null);
     setShowTaskModal(true);
   };

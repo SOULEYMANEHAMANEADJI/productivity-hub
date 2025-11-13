@@ -20,6 +20,7 @@ export function useApiSync(loadFunction, dependencies = []) {
     };
 
     load();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, dependencies);
 
   return { loading, error };

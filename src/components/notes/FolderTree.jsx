@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useNotesStore } from '../../store/useNotesStore';
-import { Folder, FolderOpen, Plus, Edit2, Trash2, ChevronRight, ChevronDown } from 'lucide-react';
+import { Folder, FolderOpen, Plus, Trash2, ChevronRight, ChevronDown } from 'lucide-react';
 
 export default function FolderTree({ onSelectFolder }) {
   const { folders, notes, addFolder, deleteFolder } = useNotesStore();

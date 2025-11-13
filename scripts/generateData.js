@@ -280,9 +280,9 @@ const generateTimeEntries = () => {
   for (let i = 0; i < 40; i++) {
     const daysAgo = Math.floor(Math.random() * 30);
     const startTime = randomDate(daysAgo);
-    const start = new Date(startTime);
+    // const start = new Date(startTime); // Non utilisé
     const duration = Math.floor(Math.random() * 180) + 15; // 15 min à 3h
-    const end = new Date(start.getTime() + duration * 60000);
+    // const end = new Date(start.getTime() + duration * 60000); // Non utilisé
     
     const project = projects[Math.floor(Math.random() * projects.length)];
     const description = descriptions[Math.floor(Math.random() * descriptions.length)];

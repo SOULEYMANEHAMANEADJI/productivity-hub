@@ -13,7 +13,7 @@ export default function RecentTasks() {
     .slice(0, 5);
   
   const getColumnName = (taskId) => {
-    for (const [colId, column] of Object.entries(columns)) {
+    for (const [, column] of Object.entries(columns)) {
       if (column.taskIds.includes(taskId)) {
         return column.title;
       }

@@ -1,5 +1,5 @@
 import { useTimeTrackerStore } from '../../store/useTimeTrackerStore';
-import { Clock, TrendingUp, Calendar, Target } from 'lucide-react';
+import { TrendingUp, Calendar, Target } from 'lucide-react';
 import { startOfWeek, endOfWeek, startOfMonth, endOfMonth } from 'date-fns';
 
 export default function TimeStats() {
