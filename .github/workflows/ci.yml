@@ -7,6 +7,9 @@ on:
     branches: [ main, develop ]
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   lint:
     name: Lint & Format Check
@@ -27,6 +30,10 @@ jobs:
       
       - name: Run ESLint
         run: npm run lint
+      
+      - name: Check format
+        run: npm run format:check
+        continue-on-error: true
 
   build:
     name: Build Application
@@ -48,12 +55,31 @@ jobs:
       
       - name: Generate test data
         run: npm run generate:data
+        continue-on-error: false
+      
+      - name: Verify db.json exists
+        run: |
+          if [ ! -f db.json ]; then
+            echo "❌ Error: db.json was not generated"
+            exit 1
+          fi
+          echo "✅ db.json exists"
       
       - name: Test modules
         run: npm run test:modules
+        continue-on-error: false
       
       - name: Build application
         run: npm run build
+        continue-on-error: false
+      
+      - name: Verify build output
+        run: |
+          if [ ! -d dist ] || [ ! -f dist/index.html ]; then
+            echo "❌ Error: Build output is missing"
+            exit 1
+          fi
+          echo "✅ Build output verified"
       
       - name: Upload build artifacts
         uses: actions/upload-artifact@v4
@@ -89,7 +115,17 @@ jobs:
       
       - name: Generate data
         run: npm run generate:data
+        continue-on-error: false
+      
+      - name: Verify db.json exists
+        run: |
+          if [ ! -f db.json ]; then
+            echo "❌ Error: db.json was not generated"
+            exit 1
+          fi
+          echo "✅ db.json exists"
       
       - name: Validate data structure
         run: npm run test:modules
+        continue-on-error: false
 

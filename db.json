@@ -1,354 +1,354 @@
 {
   "pomodoroSessions": [
     {
-      "id": "176303565753151b1w7jvy",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-10-15T19:41:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657531e56i7mzyr",
+      "id": "1763073309942ij3jqdupv",
       "type": "short-break",
       "duration": 5,
-      "startTime": "2025-11-11T09:37:00.000Z",
+      "startTime": "2025-11-08T06:49:00.000Z",
       "completed": true
     },
     {
-      "id": "1763035657531c6xzxfe0u",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-11-05T17:24:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657531nk2ytumx1",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-10-21T23:31:00.000Z",
-      "completed": false
-    },
-    {
-      "id": "1763035657531lzgxdvs2n",
-      "type": "short-break",
-      "duration": 5,
-      "startTime": "2025-10-18T10:39:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657531cp2te4ppn",
+      "id": "1763073309943h2esubzvx",
       "type": "long-break",
       "duration": 15,
-      "startTime": "2025-11-05T23:56:00.000Z",
+      "startTime": "2025-11-04T10:39:00.000Z",
       "completed": true
     },
     {
-      "id": "1763035657531wam34ouk2",
+      "id": "1763073309943awghbr79p",
       "type": "long-break",
       "duration": 15,
-      "startTime": "2025-11-08T04:19:00.000Z",
+      "startTime": "2025-10-23T11:27:00.000Z",
       "completed": true
     },
     {
-      "id": "1763035657531qxu8fpxdj",
+      "id": "1763073309943yc8bu5zh0",
       "type": "focus",
       "duration": 25,
-      "startTime": "2025-10-21T18:33:00.000Z",
+      "startTime": "2025-11-10T13:22:00.000Z",
       "completed": true
     },
     {
-      "id": "1763035657531mpq9vl353",
+      "id": "17630733099434nr9ktn1d",
       "type": "short-break",
       "duration": 5,
-      "startTime": "2025-11-01T08:06:00.000Z",
+      "startTime": "2025-11-05T12:27:00.000Z",
       "completed": true
     },
     {
-      "id": "1763035657531ikjgs42fx",
-      "type": "short-break",
-      "duration": 5,
-      "startTime": "2025-10-29T03:25:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657531vrgp6zvpb",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-10-15T05:00:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "17630356575314yyhmzn3x",
-      "type": "short-break",
-      "duration": 5,
-      "startTime": "2025-10-19T13:56:00.000Z",
-      "completed": false
-    },
-    {
-      "id": "1763035657531zvtpnvb8q",
-      "type": "short-break",
-      "duration": 5,
-      "startTime": "2025-10-16T09:17:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657531arykkblnq",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-10-15T06:20:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657531l9n1hdgj6",
-      "type": "short-break",
-      "duration": 5,
-      "startTime": "2025-11-04T10:28:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "17630356575315wywwjna0",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-10-22T09:42:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "17630356575317jiwhx8jc",
-      "type": "short-break",
-      "duration": 5,
-      "startTime": "2025-11-04T10:21:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657531gucz9syug",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-10-21T19:04:00.000Z",
-      "completed": false
-    },
-    {
-      "id": "176303565753133y3d1xfq",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-11-01T12:14:00.000Z",
-      "completed": false
-    },
-    {
-      "id": "1763035657531g1b8aewl8",
-      "type": "short-break",
-      "duration": 5,
-      "startTime": "2025-10-24T22:32:00.000Z",
-      "completed": false
-    },
-    {
-      "id": "1763035657531ggpk9uert",
-      "type": "short-break",
-      "duration": 5,
-      "startTime": "2025-10-18T10:25:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657531qayhrtko1",
-      "type": "short-break",
-      "duration": 5,
-      "startTime": "2025-10-21T07:04:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657531brsf8zj5s",
-      "type": "short-break",
-      "duration": 5,
-      "startTime": "2025-10-29T06:57:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "17630356575313db0ueiqy",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-10-31T16:01:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "17630356575317n732is5e",
-      "type": "short-break",
-      "duration": 5,
-      "startTime": "2025-10-20T18:59:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657532b14b1a9tr",
+      "id": "1763073309943c300azu4i",
       "type": "long-break",
       "duration": 15,
-      "startTime": "2025-10-20T01:36:00.000Z",
+      "startTime": "2025-11-03T00:05:00.000Z",
       "completed": true
     },
     {
-      "id": "17630356575329oo6g7rdp",
-      "type": "short-break",
-      "duration": 5,
-      "startTime": "2025-10-24T21:16:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657532xf1lsluab",
-      "type": "long-break",
-      "duration": 15,
-      "startTime": "2025-10-19T10:50:00.000Z",
+      "id": "1763073309943k4qb6kq0w",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-11-05T02:32:00.000Z",
       "completed": false
     },
     {
-      "id": "17630356575328hmekn8ik",
-      "type": "short-break",
-      "duration": 5,
-      "startTime": "2025-10-17T00:05:00.000Z",
+      "id": "1763073309943840h8ul35",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-10-19T22:47:00.000Z",
       "completed": true
     },
     {
-      "id": "1763035657532czbeqm89m",
+      "id": "1763073309943wb8iezmzj",
       "type": "short-break",
       "duration": 5,
-      "startTime": "2025-11-06T17:51:00.000Z",
+      "startTime": "2025-10-28T07:49:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943f9pda1rhy",
+      "type": "short-break",
+      "duration": 5,
+      "startTime": "2025-10-29T03:31:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943fbb2wjvka",
+      "type": "long-break",
+      "duration": 15,
+      "startTime": "2025-11-10T12:44:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "17630733099437xk9ch9nh",
+      "type": "long-break",
+      "duration": 15,
+      "startTime": "2025-10-30T04:44:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "17630733099431hs1w5fe7",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-11-12T01:26:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943lh553gmqa",
+      "type": "short-break",
+      "duration": 5,
+      "startTime": "2025-10-28T09:08:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943iswr7z0o8",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-10-16T03:29:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "17630733099437pjpopzzy",
+      "type": "long-break",
+      "duration": 15,
+      "startTime": "2025-11-04T05:58:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943rpyl7lxvp",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-11-02T14:03:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943iusvn0r0j",
+      "type": "long-break",
+      "duration": 15,
+      "startTime": "2025-10-28T11:53:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "17630733099436czbgp3u2",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-10-30T06:37:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "176307330994310h569t0g",
+      "type": "long-break",
+      "duration": 15,
+      "startTime": "2025-10-19T17:59:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943x8b2oh0e5",
+      "type": "short-break",
+      "duration": 5,
+      "startTime": "2025-10-22T09:32:00.000Z",
       "completed": false
     },
     {
-      "id": "1763035657532wdn5h91nb",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-10-16T02:50:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657532rqd0oh1jd",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-11-12T06:13:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657532gvy34bnbf",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-11-05T08:27:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657532iwmsp5e53",
+      "id": "1763073309943302stgajl",
       "type": "short-break",
       "duration": 5,
-      "startTime": "2025-10-22T13:58:00.000Z",
+      "startTime": "2025-10-15T15:30:00.000Z",
       "completed": true
     },
     {
-      "id": "1763035657532gxcl60t58",
+      "id": "176307330994312czjsy6h",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-10-29T07:09:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943c1m26xr03",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-10-24T01:33:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "17630733099434p6nvrj7d",
       "type": "short-break",
       "duration": 5,
-      "startTime": "2025-10-24T01:09:00.000Z",
+      "startTime": "2025-10-20T04:57:00.000Z",
       "completed": true
     },
     {
-      "id": "1763035657532hj848q0ve",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-11-13T02:40:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657532nqik5uswv",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-11-02T20:02:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657532yl8lvoi0n",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-11-07T19:15:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657532sxljcx0t2",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-10-17T19:14:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "1763035657532xg56aifmy",
+      "id": "176307330994379sim76qn",
       "type": "short-break",
       "duration": 5,
-      "startTime": "2025-10-21T07:25:00.000Z",
+      "startTime": "2025-11-06T10:59:00.000Z",
       "completed": true
     },
     {
-      "id": "1763035657532d7ml8kh6z",
-      "type": "short-break",
-      "duration": 5,
-      "startTime": "2025-10-21T11:49:00.000Z",
+      "id": "17630733099432hbngjhno",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-10-19T19:39:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "17630733099433hpfpva5s",
+      "type": "long-break",
+      "duration": 15,
+      "startTime": "2025-10-16T00:46:00.000Z",
       "completed": false
     },
     {
-      "id": "1763035657532419dhdsur",
+      "id": "1763073309943wxg3wu3nj",
       "type": "long-break",
       "duration": 15,
-      "startTime": "2025-10-17T20:00:00.000Z",
+      "startTime": "2025-11-10T09:00:00.000Z",
       "completed": true
     },
     {
-      "id": "1763035657532qjoiyz5j5",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-10-29T05:14:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "17630356575324gc8kxu92",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-10-25T22:53:00.000Z",
-      "completed": true
-    },
-    {
-      "id": "17630356575320iq8l0ba7",
+      "id": "1763073309943hqq0mdqjg",
       "type": "long-break",
       "duration": 15,
-      "startTime": "2025-11-04T19:46:00.000Z",
+      "startTime": "2025-10-18T22:24:00.000Z",
       "completed": true
     },
     {
-      "id": "176303565753201nnk6qs9",
-      "type": "focus",
-      "duration": 25,
-      "startTime": "2025-11-13T03:34:00.000Z",
+      "id": "176307330994307a9j2l55",
+      "type": "long-break",
+      "duration": 15,
+      "startTime": "2025-10-18T01:25:00.000Z",
       "completed": true
     },
     {
-      "id": "1763035657532pmtt37zd8",
+      "id": "1763073309943qvkvgai03",
+      "type": "long-break",
+      "duration": 15,
+      "startTime": "2025-10-27T08:26:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943qxgo7rf8s",
       "type": "short-break",
       "duration": 5,
-      "startTime": "2025-11-13T20:44:00.000Z",
+      "startTime": "2025-10-27T05:06:00.000Z",
       "completed": true
     },
     {
-      "id": "1763035657532ox105upn0",
+      "id": "176307330994367e4tn5jz",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-10-18T21:40:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943lg7ttojsq",
       "type": "short-break",
       "duration": 5,
-      "startTime": "2025-11-09T11:02:00.000Z",
+      "startTime": "2025-11-07T02:45:00.000Z",
       "completed": true
     },
     {
-      "id": "1763035657532rvnpp8ite",
+      "id": "1763073309943skv1c0d4w",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-10-29T15:28:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943lu07r3lbe",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-11-02T23:16:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943zoou1rxc8",
       "type": "long-break",
       "duration": 15,
-      "startTime": "2025-10-18T11:39:00.000Z",
+      "startTime": "2025-10-18T15:44:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "17630733099438rirxhlkw",
+      "type": "long-break",
+      "duration": 15,
+      "startTime": "2025-11-13T08:58:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "17630733099430osh2lk2t",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-10-23T08:29:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943h1twzk6dd",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-10-31T01:45:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943g88630t6q",
+      "type": "long-break",
+      "duration": 15,
+      "startTime": "2025-11-06T16:15:00.000Z",
       "completed": false
     },
     {
-      "id": "1763035657532sev19oh67",
+      "id": "1763073309943e7ssiibzb",
       "type": "long-break",
       "duration": 15,
-      "startTime": "2025-11-10T21:44:00.000Z",
+      "startTime": "2025-10-22T06:48:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943sk8c4q7ov",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-11-09T14:58:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "176307330994313pflue4b",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-10-18T04:58:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "17630733099435p6t9bere",
+      "type": "short-break",
+      "duration": 5,
+      "startTime": "2025-10-15T19:22:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "17630733099430y6qsp9dy",
+      "type": "long-break",
+      "duration": 15,
+      "startTime": "2025-10-29T01:05:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943sa5yn0xk0",
+      "type": "long-break",
+      "duration": 15,
+      "startTime": "2025-11-03T23:58:00.000Z",
       "completed": false
+    },
+    {
+      "id": "1763073309943y7lzru64m",
+      "type": "focus",
+      "duration": 25,
+      "startTime": "2025-10-24T10:54:00.000Z",
+      "completed": true
+    },
+    {
+      "id": "1763073309943xpk79cn7v",
+      "type": "long-break",
+      "duration": 15,
+      "startTime": "2025-11-08T09:21:00.000Z",
+      "completed": true
     }
   ],
   "pomodoroSettings": [
@@ -367,420 +367,413 @@
   "pomodoroCurrentSession": [],
   "tasks": [
     {
-      "id": "1763035657532xavzwxlq9",
-      "title": "Apprendre une nouvelle langue 1",
+      "id": "176307330994365mxd7oqi",
+      "title": "Faire du sport 1",
       "description": "Deadline proche",
-      "priority": "medium",
-      "tags": [
-        "important",
-        "urgent",
-        "personnel"
-      ],
-      "dueDate": null,
-      "createdAt": "2025-11-13T05:10:00.000Z",
-      "updatedAt": "2025-11-13T08:43:00.000Z",
-      "completedAt": null
-    },
-    {
-      "id": "1763035657532ihbo7y1i2",
-      "title": "Créer un portfolio 2",
-      "description": "À ne pas oublier",
       "priority": "high",
       "tags": [
-        "personnel"
-      ],
-      "dueDate": "2025-11-11T13:04:00.000Z",
-      "createdAt": "2025-11-03T14:22:00.000Z",
-      "updatedAt": "2025-11-04T13:15:00.000Z",
-      "completedAt": "2025-11-05T19:14:00.000Z"
-    },
-    {
-      "id": "1763035657532325t4c8yy",
-      "title": "Lire un livre 3",
-      "description": "Important à faire cette semaine",
-      "priority": "medium",
-      "tags": [
+        "travail",
         "personnel"
       ],
       "dueDate": null,
-      "createdAt": "2025-11-02T16:36:00.000Z",
-      "updatedAt": "2025-11-06T00:55:00.000Z",
+      "createdAt": "2025-11-03T10:45:00.000Z",
+      "updatedAt": "2025-11-08T16:52:00.000Z",
       "completedAt": null
     },
     {
-      "id": "1763035657532fmtfrld7o",
-      "title": "Planifier la semaine 4",
-      "description": "Projet personnel",
-      "priority": "medium",
+      "id": "1763073309943wm65zvis5",
+      "title": "Répondre aux emails 2",
+      "description": "Priorité haute",
+      "priority": "low",
       "tags": [
         "travail",
-        "urgent",
-        "projet"
+        "important"
       ],
-      "dueDate": "2025-11-13T10:37:00.000Z",
-      "createdAt": "2025-10-30T20:14:00.000Z",
-      "updatedAt": "2025-11-02T08:35:00.000Z",
+      "dueDate": "2025-11-05T11:48:00.000Z",
+      "createdAt": "2025-10-30T21:57:00.000Z",
+      "updatedAt": "2025-11-01T08:08:00.000Z",
       "completedAt": null
     },
     {
-      "id": "1763035657532jugce8p6y",
-      "title": "Apprendre TypeScript 5",
+      "id": "1763073309943vyo1dn5sc",
+      "title": "Préparer la présentation 3",
       "description": "Deadline proche",
       "priority": "low",
       "tags": [
-        "important",
         "personnel",
-        "travail"
+        "urgent"
       ],
-      "dueDate": "2025-11-12T02:49:00.000Z",
-      "createdAt": "2025-10-27T01:38:00.000Z",
-      "updatedAt": "2025-10-28T02:22:00.000Z",
-      "completedAt": "2025-11-13T12:11:55.509Z"
+      "dueDate": "2025-11-09T15:20:00.000Z",
+      "createdAt": "2025-11-05T13:30:00.000Z",
+      "updatedAt": "2025-11-11T07:19:00.000Z",
+      "completedAt": null
     },
     {
-      "id": "1763035657532u8yzagcqm",
-      "title": "Appeler la famille 6",
+      "id": "1763073309943thi048k0o",
+      "title": "Faire du sport 4",
+      "description": "Deadline proche",
+      "priority": "medium",
+      "tags": [
+        "personnel"
+      ],
+      "dueDate": "2025-11-12T20:59:00.000Z",
+      "createdAt": "2025-11-02T21:37:00.000Z",
+      "updatedAt": "2025-11-04T13:55:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": "17630733099432goh1to1j",
+      "title": "Planifier la semaine 5",
+      "description": "Priorité haute",
+      "priority": "medium",
+      "tags": [
+        "personnel"
+      ],
+      "dueDate": "2025-11-11T17:20:00.000Z",
+      "createdAt": "2025-10-26T00:01:00.000Z",
+      "updatedAt": "2025-11-04T21:10:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": "1763073309943m766ywpqm",
+      "title": "Organiser le bureau 6",
+      "description": "Priorité haute",
+      "priority": "low",
+      "tags": [
+        "projet"
+      ],
+      "dueDate": null,
+      "createdAt": "2025-10-29T03:38:00.000Z",
+      "updatedAt": "2025-11-03T20:08:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": "1763073309943ab1r2hm1w",
+      "title": "Planifier la semaine 7",
       "description": "Priorité haute",
       "priority": "low",
       "tags": [
         "urgent",
+        "projet"
+      ],
+      "dueDate": null,
+      "createdAt": "2025-10-30T09:47:00.000Z",
+      "updatedAt": "2025-11-02T13:17:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": "1763073309943xiz31codj",
+      "title": "Faire les courses 8",
+      "description": "À ne pas oublier",
+      "priority": "medium",
+      "tags": [
+        "travail"
+      ],
+      "dueDate": null,
+      "createdAt": "2025-11-04T11:56:00.000Z",
+      "updatedAt": "2025-11-13T17:58:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": "17630733099444mgkiz76f",
+      "title": "Organiser le bureau 9",
+      "description": "À ne pas oublier",
+      "priority": "high",
+      "tags": [
         "cours"
       ],
       "dueDate": null,
-      "createdAt": "2025-11-02T05:51:00.000Z",
-      "updatedAt": "2025-11-04T21:14:00.000Z",
-      "completedAt": "2025-11-13T18:57:08.389Z"
+      "createdAt": "2025-11-12T05:28:00.000Z",
+      "updatedAt": "2025-11-13T16:09:00.000Z",
+      "completedAt": null
     },
     {
-      "id": "1763035657532bbiwy3116",
-      "title": "Organiser le bureau 7",
+      "id": "17630733099440jf3282ew",
+      "title": "Planifier la semaine 10",
       "description": "À ne pas oublier",
-      "priority": "low",
+      "priority": "medium",
       "tags": [
+        "projet",
         "travail"
       ],
-      "dueDate": "2025-11-11T17:41:00.000Z",
-      "createdAt": "2025-10-29T05:04:00.000Z",
-      "updatedAt": "2025-11-04T07:14:00.000Z",
-      "completedAt": null
-    },
-    {
-      "id": "1763035657532xo5bsukqp",
-      "title": "Planifier la semaine 8",
-      "description": "Deadline proche",
-      "priority": "high",
-      "tags": [
-        "important",
-        "travail"
-      ],
-      "dueDate": null,
-      "createdAt": "2025-11-10T16:43:00.000Z",
-      "updatedAt": "2025-11-13T12:05:00.000Z",
-      "completedAt": null
-    },
-    {
-      "id": "1763035657532cwoqqc6gl",
-      "title": "Faire du sport 9",
-      "description": "Deadline proche",
-      "priority": "medium",
-      "tags": [
-        "urgent"
-      ],
-      "dueDate": "2025-11-06T21:16:00.000Z",
-      "createdAt": "2025-11-02T02:34:00.000Z",
-      "updatedAt": "2025-11-08T02:26:00.000Z",
-      "completedAt": null
-    },
-    {
-      "id": "17630356575320tyck4c46",
-      "title": "Réviser le cours de React 10",
-      "description": "Deadline proche",
-      "priority": "low",
-      "tags": [
-        "urgent",
-        "important",
-        "projet"
-      ],
-      "dueDate": "2025-11-09T21:15:00.000Z",
-      "createdAt": "2025-10-29T21:58:00.000Z",
-      "updatedAt": "2025-11-04T01:27:00.000Z",
-      "completedAt": "2025-11-13T18:57:09.849Z"
-    },
-    {
-      "id": "17630356575324fj9kzc03",
-      "title": "Planifier la semaine 11",
-      "description": "Important à faire cette semaine",
-      "priority": "medium",
-      "tags": [
-        "important"
-      ],
-      "dueDate": "2025-11-05T21:22:00.000Z",
-      "createdAt": "2025-11-12T20:02:00.000Z",
-      "updatedAt": "2025-11-13T06:52:00.000Z",
-      "completedAt": null
-    },
-    {
-      "id": "1763035657532nqzp62c23",
-      "title": "Appeler la famille 12",
-      "description": "Deadline proche",
-      "priority": "medium",
-      "tags": [
-        "projet"
-      ],
-      "dueDate": "2025-11-09T03:11:00.000Z",
-      "createdAt": "2025-11-11T14:38:00.000Z",
-      "updatedAt": "2025-11-13T00:00:00.000Z",
-      "completedAt": null
-    },
-    {
-      "id": "1763035657532i7yn15aek",
-      "title": "Appeler la famille 13",
-      "description": "Projet personnel",
-      "priority": "low",
-      "tags": [
-        "important",
-        "personnel"
-      ],
-      "dueDate": "2025-11-13T00:32:00.000Z",
-      "createdAt": "2025-10-29T07:01:00.000Z",
-      "updatedAt": "2025-11-02T18:57:00.000Z",
-      "completedAt": "2025-11-04T19:56:00.000Z"
-    },
-    {
-      "id": "1763035657532ei88jsgds",
-      "title": "Planifier la semaine 14",
-      "description": "Priorité haute",
-      "priority": "low",
-      "tags": [
-        "cours",
-        "projet"
-      ],
-      "dueDate": null,
-      "createdAt": "2025-11-06T00:20:00.000Z",
-      "updatedAt": "2025-11-12T05:08:00.000Z",
+      "dueDate": "2025-11-09T15:36:00.000Z",
+      "createdAt": "2025-11-08T23:55:00.000Z",
+      "updatedAt": "2025-11-12T02:18:00.000Z",
       "completedAt": "2025-11-09T15:08:00.000Z"
     },
     {
-      "id": "17630356575322f9xuwfye",
-      "title": "Créer un portfolio 15",
+      "id": "176307330994497g2v9qua",
+      "title": "Planifier la semaine 11",
       "description": "Important à faire cette semaine",
-      "priority": "medium",
+      "priority": "low",
       "tags": [
-        "projet"
+        "personnel",
+        "cours"
       ],
       "dueDate": null,
-      "createdAt": "2025-10-26T14:45:00.000Z",
-      "updatedAt": "2025-11-01T16:38:00.000Z",
-      "completedAt": null
+      "createdAt": "2025-11-05T07:50:00.000Z",
+      "updatedAt": "2025-11-10T06:42:00.000Z",
+      "completedAt": "2025-11-08T20:03:00.000Z"
     },
     {
-      "id": "17630356575324nsjq9baw",
-      "title": "Écrire un article 16",
+      "id": "17630733099446u959muct",
+      "title": "Créer un portfolio 12",
       "description": "Projet personnel",
       "priority": "high",
       "tags": [
-        "urgent",
+        "cours"
+      ],
+      "dueDate": "2025-11-05T18:01:00.000Z",
+      "createdAt": "2025-11-01T01:59:00.000Z",
+      "updatedAt": "2025-11-07T20:06:00.000Z",
+      "completedAt": "2025-11-13T02:44:00.000Z"
+    },
+    {
+      "id": "1763073309944gy5m4ac1m",
+      "title": "Préparer la présentation 13",
+      "description": "Priorité haute",
+      "priority": "high",
+      "tags": [
         "cours"
       ],
       "dueDate": null,
-      "createdAt": "2025-11-11T10:15:00.000Z",
-      "updatedAt": "2025-11-13T23:21:00.000Z",
+      "createdAt": "2025-11-01T12:36:00.000Z",
+      "updatedAt": "2025-11-02T08:18:00.000Z",
       "completedAt": null
     },
     {
-      "id": "17630356575328fmopr5tv",
-      "title": "Lire un livre 17",
-      "description": "Priorité haute",
+      "id": "17630733099441w3ddr1ye",
+      "title": "Réparer l'ordinateur 14",
+      "description": "Important à faire cette semaine",
       "priority": "low",
+      "tags": [
+        "important"
+      ],
+      "dueDate": "2025-11-04T03:47:00.000Z",
+      "createdAt": "2025-11-02T14:54:00.000Z",
+      "updatedAt": "2025-11-07T09:33:00.000Z",
+      "completedAt": "2025-11-04T03:48:00.000Z"
+    },
+    {
+      "id": "1763073309944he00kmse1",
+      "title": "Faire du sport 15",
+      "description": "À ne pas oublier",
+      "priority": "high",
+      "tags": [
+        "important"
+      ],
+      "dueDate": "2025-11-11T11:58:00.000Z",
+      "createdAt": "2025-11-05T15:31:00.000Z",
+      "updatedAt": "2025-11-07T01:36:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": "1763073309944csv51oia8",
+      "title": "Faire les courses 16",
+      "description": "Projet personnel",
+      "priority": "high",
       "tags": [
         "travail",
-        "personnel"
-      ],
-      "dueDate": "2025-11-11T03:28:00.000Z",
-      "createdAt": "2025-11-01T15:02:00.000Z",
-      "updatedAt": "2025-11-06T21:14:00.000Z",
-      "completedAt": null
-    },
-    {
-      "id": "17630356575324o8ty5cov",
-      "title": "Réviser le cours de React 18",
-      "description": "Projet personnel",
-      "priority": "low",
-      "tags": [
-        "urgent",
-        "projet",
         "cours"
       ],
-      "dueDate": null,
-      "createdAt": "2025-11-01T20:13:00.000Z",
-      "updatedAt": "2025-11-12T00:00:00.000Z",
+      "dueDate": "2025-11-10T17:34:00.000Z",
+      "createdAt": "2025-11-09T00:06:00.000Z",
+      "updatedAt": "2025-11-10T05:55:00.000Z",
       "completedAt": null
     },
     {
-      "id": "17630356575329itba8jc8",
-      "title": "Répondre aux emails 19",
-      "description": "À ne pas oublier",
+      "id": "1763073309944d5aq9d3h4",
+      "title": "Préparer la présentation 17",
+      "description": "Projet personnel",
       "priority": "medium",
       "tags": [
         "projet",
-        "cours"
+        "personnel"
       ],
-      "dueDate": "2025-11-12T21:31:00.000Z",
-      "createdAt": "2025-11-08T19:55:00.000Z",
-      "updatedAt": "2025-11-13T01:27:00.000Z",
+      "dueDate": "2025-11-10T18:08:00.000Z",
+      "createdAt": "2025-10-28T00:46:00.000Z",
+      "updatedAt": "2025-10-30T10:27:00.000Z",
       "completedAt": null
     },
     {
-      "id": "1763035657532581dic20s",
+      "id": "1763073309944v9qcibe34",
+      "title": "Apprendre TypeScript 18",
+      "description": "Deadline proche",
+      "priority": "low",
+      "tags": [
+        "travail"
+      ],
+      "dueDate": null,
+      "createdAt": "2025-11-12T17:08:00.000Z",
+      "updatedAt": "2025-11-13T21:15:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": "1763073309944tcyr2cjt6",
+      "title": "Préparer la présentation 19",
+      "description": "Deadline proche",
+      "priority": "medium",
+      "tags": [
+        "personnel",
+        "travail"
+      ],
+      "dueDate": null,
+      "createdAt": "2025-10-31T10:52:00.000Z",
+      "updatedAt": "2025-11-08T07:42:00.000Z",
+      "completedAt": "2025-11-10T00:25:00.000Z"
+    },
+    {
+      "id": "1763073309944vcimg1n3e",
       "title": "Répondre aux emails 20",
       "description": "Priorité haute",
       "priority": "low",
       "tags": [
+        "personnel",
         "important"
       ],
-      "dueDate": null,
-      "createdAt": "2025-11-04T22:44:00.000Z",
-      "updatedAt": "2025-11-07T06:21:00.000Z",
+      "dueDate": "2025-11-09T23:13:00.000Z",
+      "createdAt": "2025-11-11T01:32:00.000Z",
+      "updatedAt": "2025-11-13T00:25:00.000Z",
       "completedAt": null
     },
     {
-      "id": "1763035657532119az0k70",
-      "title": "Réparer l'ordinateur 21",
+      "id": "1763073309944pynn24zzq",
+      "title": "Apprendre TypeScript 21",
       "description": "Priorité haute",
       "priority": "low",
-      "tags": [
-        "cours",
-        "travail",
-        "projet"
-      ],
-      "dueDate": null,
-      "createdAt": "2025-10-29T21:40:00.000Z",
-      "updatedAt": "2025-11-01T11:57:00.000Z",
-      "completedAt": "2025-11-13T12:07:00.000Z"
-    },
-    {
-      "id": "17630356575322blw3rtt7",
-      "title": "Faire les courses 22",
-      "description": "Deadline proche",
-      "priority": "high",
-      "tags": [
-        "important",
-        "projet"
-      ],
-      "dueDate": null,
-      "createdAt": "2025-11-06T20:14:00.000Z",
-      "updatedAt": "2025-11-09T21:09:00.000Z",
-      "completedAt": null
-    },
-    {
-      "id": "1763035657532yw3kufh3h",
-      "title": "Organiser le bureau 23",
-      "description": "Priorité haute",
-      "priority": "high",
-      "tags": [
-        "important"
-      ],
-      "dueDate": null,
-      "createdAt": "2025-10-25T18:51:00.000Z",
-      "updatedAt": "2025-10-31T01:08:00.000Z",
-      "completedAt": null
-    },
-    {
-      "id": "17630356575321l0uh8bay",
-      "title": "Planifier la semaine 24",
-      "description": "Priorité haute",
-      "priority": "high",
-      "tags": [
-        "personnel"
-      ],
-      "dueDate": "2025-11-04T03:28:00.000Z",
-      "createdAt": "2025-11-06T08:57:00.000Z",
-      "updatedAt": "2025-11-09T19:23:00.000Z",
-      "completedAt": "2025-11-09T04:53:00.000Z"
-    },
-    {
-      "id": "1763035657532m22siqxxc",
-      "title": "Faire les exercices de JavaScript 25",
-      "description": "À ne pas oublier",
-      "priority": "high",
       "tags": [
         "urgent",
-        "personnel"
-      ],
-      "dueDate": null,
-      "createdAt": "2025-11-13T06:03:00.000Z",
-      "updatedAt": "2025-11-13T02:32:00.000Z",
-      "completedAt": null
-    },
-    {
-      "id": "17630356575323p1ei3877",
-      "title": "Réviser le cours de React 26",
-      "description": "Important à faire cette semaine",
-      "priority": "low",
-      "tags": [
-        "projet",
         "travail"
       ],
       "dueDate": null,
-      "createdAt": "2025-11-06T22:36:00.000Z",
-      "updatedAt": "2025-11-07T00:46:00.000Z",
+      "createdAt": "2025-11-06T10:59:00.000Z",
+      "updatedAt": "2025-11-13T15:06:00.000Z",
+      "completedAt": "2025-11-13T01:13:00.000Z"
+    },
+    {
+      "id": "1763073309944r7lvs4l6k",
+      "title": "Appeler la famille 22",
+      "description": "Projet personnel",
+      "priority": "low",
+      "tags": [
+        "personnel"
+      ],
+      "dueDate": "2025-11-09T03:33:00.000Z",
+      "createdAt": "2025-11-06T23:49:00.000Z",
+      "updatedAt": "2025-11-13T05:13:00.000Z",
       "completedAt": null
     },
     {
-      "id": "1763035657532tz0zv648b",
-      "title": "Apprendre une nouvelle langue 27",
+      "id": "1763073309944f4f4z4mc9",
+      "title": "Répondre aux emails 23",
+      "description": "À ne pas oublier",
+      "priority": "low",
+      "tags": [
+        "personnel",
+        "travail"
+      ],
+      "dueDate": null,
+      "createdAt": "2025-10-31T09:00:00.000Z",
+      "updatedAt": "2025-11-09T21:07:00.000Z",
+      "completedAt": "2025-11-01T05:39:00.000Z"
+    },
+    {
+      "id": "1763073309944pnfc8dcn8",
+      "title": "Apprendre TypeScript 24",
       "description": "Projet personnel",
       "priority": "high",
       "tags": [
-        "projet",
-        "important",
-        "urgent"
+        "travail",
+        "important"
       ],
-      "dueDate": "2025-11-11T11:03:00.000Z",
-      "createdAt": "2025-11-04T09:09:00.000Z",
-      "updatedAt": "2025-11-05T00:41:00.000Z",
-      "completedAt": "2025-11-05T07:24:00.000Z"
+      "dueDate": "2025-11-12T05:47:00.000Z",
+      "createdAt": "2025-11-11T12:55:00.000Z",
+      "updatedAt": "2025-11-12T02:21:00.000Z",
+      "completedAt": null
     },
     {
-      "id": "1763035657532w7euk2bf2",
+      "id": "1763073309944kc99yoqb4",
+      "title": "Apprendre TypeScript 25",
+      "description": "À ne pas oublier",
+      "priority": "medium",
+      "tags": [
+        "personnel",
+        "important",
+        "projet"
+      ],
+      "dueDate": "2025-11-06T14:37:00.000Z",
+      "createdAt": "2025-11-11T17:36:00.000Z",
+      "updatedAt": "2025-11-13T16:14:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": "1763073309944zijps1bjl",
+      "title": "Réparer l'ordinateur 26",
+      "description": "Important à faire cette semaine",
+      "priority": "medium",
+      "tags": [
+        "cours",
+        "important"
+      ],
+      "dueDate": "2025-11-07T14:56:00.000Z",
+      "createdAt": "2025-11-07T23:38:00.000Z",
+      "updatedAt": "2025-11-13T18:48:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": "1763073309944zexvkkkxv",
+      "title": "Appeler la famille 27",
+      "description": "Important à faire cette semaine",
+      "priority": "medium",
+      "tags": [
+        "cours",
+        "important",
+        "personnel"
+      ],
+      "dueDate": null,
+      "createdAt": "2025-11-02T22:02:00.000Z",
+      "updatedAt": "2025-11-08T06:34:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": "1763073309944g68v7uy0o",
       "title": "Apprendre TypeScript 28",
       "description": "Projet personnel",
       "priority": "medium",
       "tags": [
-        "projet"
-      ],
-      "dueDate": "2025-11-09T06:57:00.000Z",
-      "createdAt": "2025-11-06T00:36:00.000Z",
-      "updatedAt": "2025-11-09T09:51:00.000Z",
-      "completedAt": null
-    },
-    {
-      "id": "17630356575323trwxz6bo",
-      "title": "Écrire un article 29",
-      "description": "Important à faire cette semaine",
-      "priority": "medium",
-      "tags": [
-        "projet",
         "important"
       ],
-      "dueDate": null,
-      "createdAt": "2025-11-09T04:45:00.000Z",
-      "updatedAt": "2025-11-12T16:33:00.000Z",
+      "dueDate": "2025-11-07T02:48:00.000Z",
+      "createdAt": "2025-11-03T15:48:00.000Z",
+      "updatedAt": "2025-11-04T16:26:00.000Z",
       "completedAt": null
     },
     {
-      "id": "1763035657532wo0wggwne",
-      "title": "Appeler la famille 30",
-      "description": "Important à faire cette semaine",
-      "priority": "medium",
+      "id": "17630733099440uhmzgn0q",
+      "title": "Répondre aux emails 29",
+      "description": "Deadline proche",
+      "priority": "low",
       "tags": [
-        "travail",
-        "cours"
+        "personnel"
       ],
       "dueDate": null,
-      "createdAt": "2025-11-03T16:42:00.000Z",
-      "updatedAt": "2025-11-09T01:18:00.000Z",
-      "completedAt": "2025-11-09T12:03:00.000Z"
+      "createdAt": "2025-10-31T10:47:00.000Z",
+      "updatedAt": "2025-11-07T04:31:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": "1763073309944fsta7ly23",
+      "title": "Apprendre TypeScript 30",
+      "description": "Priorité haute",
+      "priority": "low",
+      "tags": [
+        "important",
+        "urgent"
+      ],
+      "dueDate": "2025-11-09T13:30:00.000Z",
+      "createdAt": "2025-10-30T09:19:00.000Z",
+      "updatedAt": "2025-11-06T01:13:00.000Z",
+      "completedAt": null
     }
   ],
   "columns": [
@@ -790,48 +783,48 @@
         "id": "todo",
         "title": "À faire",
         "taskIds": [
-          "17630356575324fj9kzc03",
-          "1763035657532nqzp62c23",
-          "17630356575322f9xuwfye",
-          "17630356575324nsjq9baw",
-          "17630356575329itba8jc8",
-          "17630356575323p1ei3877",
-          "17630356575323trwxz6bo"
+          "176307330994365mxd7oqi",
+          "1763073309943wm65zvis5",
+          "1763073309943vyo1dn5sc",
+          "1763073309943thi048k0o",
+          "17630733099432goh1to1j",
+          "1763073309943m766ywpqm",
+          "1763073309943xiz31codj",
+          "17630733099444mgkiz76f",
+          "1763073309944d5aq9d3h4",
+          "1763073309944vcimg1n3e",
+          "1763073309944pnfc8dcn8",
+          "1763073309944zijps1bjl",
+          "1763073309944zexvkkkxv",
+          "1763073309944g68v7uy0o"
         ]
       },
       "inProgress": {
         "id": "inProgress",
         "title": "En cours",
         "taskIds": [
-          "1763035657532xavzwxlq9",
-          "1763035657532xo5bsukqp",
-          "1763035657532fmtfrld7o",
-          "1763035657532cwoqqc6gl",
-          "1763035657532bbiwy3116",
-          "1763035657532325t4c8yy",
-          "17630356575328fmopr5tv",
-          "17630356575324o8ty5cov",
-          "1763035657532581dic20s",
-          "17630356575322blw3rtt7",
-          "1763035657532yw3kufh3h",
-          "1763035657532m22siqxxc",
-          "1763035657532w7euk2bf2"
+          "1763073309943ab1r2hm1w",
+          "1763073309944gy5m4ac1m",
+          "1763073309944he00kmse1",
+          "1763073309944csv51oia8",
+          "1763073309944v9qcibe34",
+          "1763073309944r7lvs4l6k",
+          "1763073309944kc99yoqb4",
+          "17630733099440uhmzgn0q",
+          "1763073309944fsta7ly23"
         ]
       },
       "done": {
         "id": "done",
         "title": "Terminé",
         "taskIds": [
-          "17630356575320tyck4c46",
-          "1763035657532u8yzagcqm",
-          "1763035657532ihbo7y1i2",
-          "1763035657532i7yn15aek",
-          "1763035657532ei88jsgds",
-          "1763035657532jugce8p6y",
-          "1763035657532119az0k70",
-          "17630356575321l0uh8bay",
-          "1763035657532tz0zv648b",
-          "1763035657532wo0wggwne"
+          "17630733099440jf3282ew",
+          "176307330994497g2v9qua",
+          "17630733099446u959muct",
+          "17630733099441w3ddr1ye",
+          "1763073309944tcyr2cjt6",
+          "1763073309944pynn24zzq",
+          "1763073309944f4f4z4mc9"
         ]
       }
     }
@@ -846,107 +839,240 @@
   ],
   "notes": [
     {
-      "id": "1763035657532r6w3jgxaq",
-      "title": "Sans titre",
-      "content": "",
-      "folderId": "default",
+      "id": "176307330994447ua9albm",
+      "title": "Notes de cours React 1",
+      "content": "### Sous-section\n\n- Point 1\n- Point 2\n- Point 3",
+      "folderId": "travail",
       "tags": [
-        "cours",
         "important"
       ],
-      "pinned": false,
-      "createdAt": "2025-10-30T18:59:00.000Z",
-      "updatedAt": "2025-11-13T12:10:23.802Z"
+      "pinned": true,
+      "createdAt": "2025-11-01T21:40:00.000Z",
+      "updatedAt": "2025-11-10T00:49:00.000Z"
     },
     {
-      "id": "1763035657532sc0396lyo",
-      "title": "Recettes de cuisine 4",
-      "content": "### Sous-section\n\n- Point 1\n- Point 2\n- Point 3",
-      "folderId": "default",
-      "tags": [],
-      "pinned": false,
-      "createdAt": "2025-10-24T11:31:00.000Z",
-      "updatedAt": "2025-11-07T17:45:00.000Z"
-    },
-    {
-      "id": "1763035657532c4k7e1ctc",
-      "title": "Journal de bord 15",
-      "content": "# Titre\n\nContenu de la note avec du **markdown**.\n\n- Liste\n- À faire\n- Notes",
+      "id": "1763073309944isxd3edzk",
+      "title": "Plan de formation 2",
+      "content": "## Section\n\nTexte important ici.",
       "folderId": "default",
       "tags": [
         "important",
         "travail"
       ],
-      "pinned": true,
-      "createdAt": "2025-11-01T09:49:00.000Z",
-      "updatedAt": "2025-11-07T00:57:00.000Z"
+      "pinned": false,
+      "createdAt": "2025-11-12T07:26:00.000Z",
+      "updatedAt": "2025-11-13T10:20:00.000Z"
     },
     {
-      "id": "17630356575323mlcs0n6u",
-      "title": "Réflexions personnelles 16",
+      "id": "1763073309944cgt87ymvb",
+      "title": "Notes de réunion 3",
       "content": "# Titre\n\nContenu de la note avec du **markdown**.\n\n- Liste\n- À faire\n- Notes",
-      "folderId": "default",
+      "folderId": "personnel",
       "tags": [
-        "idées",
-        "travail"
+        "cours"
       ],
       "pinned": false,
-      "createdAt": "2025-10-16T23:15:00.000Z",
-      "updatedAt": "2025-11-10T06:43:00.000Z"
+      "createdAt": "2025-10-24T11:47:00.000Z",
+      "updatedAt": "2025-10-26T15:03:00.000Z"
     },
     {
-      "id": "1763035657532ggnd6wr84",
-      "title": "Journal de bord 17",
-      "content": "# Titre\n\nContenu de la note avec du **markdown**.\n\n- Liste\n- À faire\n- Notes",
-      "folderId": "default",
+      "id": "1763073309944r8sccpjl5",
+      "title": "Plan de formation 4",
+      "content": "## Section\n\nTexte important ici.",
+      "folderId": "travail",
+      "tags": [
+        "travail",
+        "cours"
+      ],
+      "pinned": false,
+      "createdAt": "2025-11-03T11:57:00.000Z",
+      "updatedAt": "2025-11-11T03:27:00.000Z"
+    },
+    {
+      "id": "1763073309944p3jtcayoe",
+      "title": "Liste de lecture 5",
+      "content": "## Section\n\nTexte important ici.",
+      "folderId": "personnel",
+      "tags": [
+        "travail",
+        "personnel"
+      ],
+      "pinned": true,
+      "createdAt": "2025-10-31T01:52:00.000Z",
+      "updatedAt": "2025-11-11T23:45:00.000Z"
+    },
+    {
+      "id": "17630733099441wftz8vfw",
+      "title": "Liste de lecture 6",
+      "content": "### Sous-section\n\n- Point 1\n- Point 2\n- Point 3",
+      "folderId": "travail",
       "tags": [
         "idées"
       ],
       "pinned": false,
-      "createdAt": "2025-10-22T08:35:00.000Z",
-      "updatedAt": "2025-11-02T05:31:00.000Z"
+      "createdAt": "2025-10-30T04:14:00.000Z",
+      "updatedAt": "2025-11-03T06:14:00.000Z"
     },
     {
-      "id": "1763035657532av76xvi5m",
-      "title": "Idées de projet 18",
+      "id": "1763073309944ridkm5avr",
+      "title": "Réflexions personnelles 7",
+      "content": "### Sous-section\n\n- Point 1\n- Point 2\n- Point 3",
+      "folderId": "travail",
+      "tags": [
+        "important"
+      ],
+      "pinned": false,
+      "createdAt": "2025-10-15T11:13:00.000Z",
+      "updatedAt": "2025-11-10T07:16:00.000Z"
+    },
+    {
+      "id": "1763073309944q8jrpz2ph",
+      "title": "Recettes de cuisine 8",
+      "content": "## Section\n\nTexte important ici.",
+      "folderId": "personnel",
+      "tags": [
+        "idées"
+      ],
+      "pinned": true,
+      "createdAt": "2025-11-07T14:03:00.000Z",
+      "updatedAt": "2025-11-08T11:41:00.000Z"
+    },
+    {
+      "id": "17630733099446j8v1mmqu",
+      "title": "Notes de réunion 9",
+      "content": "# Titre\n\nContenu de la note avec du **markdown**.\n\n- Liste\n- À faire\n- Notes",
+      "folderId": "travail",
+      "tags": [
+        "important"
+      ],
+      "pinned": false,
+      "createdAt": "2025-11-07T03:00:00.000Z",
+      "updatedAt": "2025-11-10T00:10:00.000Z"
+    },
+    {
+      "id": "1763073309944w2a4k06dc",
+      "title": "Notes de cours React 10",
+      "content": "## Section\n\nTexte important ici.",
+      "folderId": "personnel",
+      "tags": [],
+      "pinned": false,
+      "createdAt": "2025-11-06T09:00:00.000Z",
+      "updatedAt": "2025-11-12T18:16:00.000Z"
+    },
+    {
+      "id": "1763073309944qckwpyk9a",
+      "title": "Liste de lecture 11",
+      "content": "## Section\n\nTexte important ici.",
+      "folderId": "personnel",
+      "tags": [],
+      "pinned": false,
+      "createdAt": "2025-10-30T14:15:00.000Z",
+      "updatedAt": "2025-11-04T14:17:00.000Z"
+    },
+    {
+      "id": "1763073309944iv1ea8o0r",
+      "title": "Recettes de cuisine 12",
+      "content": "## Section\n\nTexte important ici.",
+      "folderId": "default",
+      "tags": [],
+      "pinned": false,
+      "createdAt": "2025-11-06T19:26:00.000Z",
+      "updatedAt": "2025-11-07T12:08:00.000Z"
+    },
+    {
+      "id": "17630733099448p41tzuk6",
+      "title": "Notes de cours React 13",
+      "content": "## Section\n\nTexte important ici.",
+      "folderId": "default",
+      "tags": [
+        "important"
+      ],
+      "pinned": false,
+      "createdAt": "2025-11-03T19:34:00.000Z",
+      "updatedAt": "2025-11-10T21:11:00.000Z"
+    },
+    {
+      "id": "17630733099444denxqh25",
+      "title": "Plan de formation 14",
+      "content": "### Sous-section\n\n- Point 1\n- Point 2\n- Point 3",
+      "folderId": "default",
+      "tags": [],
+      "pinned": false,
+      "createdAt": "2025-11-10T22:03:00.000Z",
+      "updatedAt": "2025-11-12T07:37:00.000Z"
+    },
+    {
+      "id": "1763073309944d8a9zazjp",
+      "title": "Journal de bord 15",
       "content": "### Sous-section\n\n- Point 1\n- Point 2\n- Point 3",
       "folderId": "default",
       "tags": [
         "idées"
       ],
+      "pinned": false,
+      "createdAt": "2025-11-13T21:00:00.000Z",
+      "updatedAt": "2025-11-13T12:39:00.000Z"
+    },
+    {
+      "id": "1763073309944og2s2ygjb",
+      "title": "Brainstorming 16",
+      "content": "### Sous-section\n\n- Point 1\n- Point 2\n- Point 3",
+      "folderId": "default",
+      "tags": [],
+      "pinned": false,
+      "createdAt": "2025-10-26T18:26:00.000Z",
+      "updatedAt": "2025-11-07T19:18:00.000Z"
+    },
+    {
+      "id": "1763073309944eb6nj5ff0",
+      "title": "Brainstorming 17",
+      "content": "### Sous-section\n\n- Point 1\n- Point 2\n- Point 3",
+      "folderId": "personnel",
+      "tags": [
+        "important"
+      ],
+      "pinned": false,
+      "createdAt": "2025-10-16T17:53:00.000Z",
+      "updatedAt": "2025-11-06T15:22:00.000Z"
+    },
+    {
+      "id": "1763073309944gltvjhyjf",
+      "title": "Liste de lecture 18",
+      "content": "## Section\n\nTexte important ici.",
+      "folderId": "travail",
+      "tags": [
+        "personnel",
+        "important"
+      ],
       "pinned": true,
-      "createdAt": "2025-10-30T17:24:00.000Z",
-      "updatedAt": "2025-11-07T17:37:00.000Z"
+      "createdAt": "2025-10-16T15:04:00.000Z",
+      "updatedAt": "2025-11-12T17:29:00.000Z"
     },
     {
-      "id": "1763035848983",
-      "title": "Sans titre",
-      "content": "",
-      "folderId": "default",
-      "tags": [],
-      "pinned": false,
-      "createdAt": "2025-11-13T12:10:48.983Z",
-      "updatedAt": "2025-11-13T12:10:49.077Z"
+      "id": "1763073309944me5rvnu6v",
+      "title": "Idées de projet 19",
+      "content": "## Section\n\nTexte important ici.",
+      "folderId": "personnel",
+      "tags": [
+        "travail",
+        "idées"
+      ],
+      "pinned": true,
+      "createdAt": "2025-11-05T03:38:00.000Z",
+      "updatedAt": "2025-11-07T01:53:00.000Z"
     },
     {
-      "id": "1763035851368",
-      "title": "Sans titre",
-      "content": "",
-      "folderId": "default",
-      "tags": [],
+      "id": "176307330994487uhdffhi",
+      "title": "Notes de cours React 20",
+      "content": "### Sous-section\n\n- Point 1\n- Point 2\n- Point 3",
+      "folderId": "personnel",
+      "tags": [
+        "idées",
+        "travail"
+      ],
       "pinned": false,
-      "createdAt": "2025-11-13T12:10:51.368Z",
-      "updatedAt": "2025-11-13T12:10:51.447Z"
-    },
-    {
-      "id": "1763035852363",
-      "title": "Sans titre",
-      "content": "",
-      "folderId": "default",
-      "tags": [],
-      "pinned": false,
-      "createdAt": "2025-11-13T12:10:52.363Z",
-      "updatedAt": "2025-11-13T12:10:52.513Z"
+      "createdAt": "2025-10-16T21:32:00.000Z",
+      "updatedAt": "2025-10-28T14:58:00.000Z"
     }
   ],
   "folders": [
@@ -957,153 +1083,107 @@
       "parentId": null
     },
     {
-      "id": "17630356575338vsd9myal",
+      "id": "1763073309946fgd9w0hpe",
       "name": "Travail",
       "color": "#0ea5e9",
       "parentId": null
     },
     {
-      "id": "1763035657533v19x812vv",
+      "id": "1763073309946370x36wh8",
       "name": "Personnel",
       "color": "#10b981",
       "parentId": null
     }
   ],
-  "notesActiveNoteId": [
-    {
-      "id": 1,
-      "value": "1763035657532r6w3jgxaq"
-    }
-  ],
+  "notesActiveNoteId": [],
   "habits": [
     {
-      "id": "1763035657532w1fn6ashl",
+      "id": "1763073309944dntx4kgit",
       "name": "Boire 2L d'eau",
       "icon": "🎯",
       "color": "#0ea5e9",
       "frequency": "daily",
       "goal": 3,
-      "createdAt": "2025-10-26T07:22:00.000Z",
+      "createdAt": "2025-10-28T01:50:00.000Z",
       "reminder": null
     },
     {
-      "id": "17630356575322u6wzdz99",
+      "id": "17630733099449h79gqa8x",
       "name": "Faire du sport",
       "icon": "💪",
       "color": "#10b981",
       "frequency": "daily",
       "goal": 1,
-      "createdAt": "2025-11-02T07:36:00.000Z",
+      "createdAt": "2025-11-12T05:00:00.000Z",
       "reminder": null
     },
     {
-      "id": "17630356575329rp6sw9r9",
+      "id": "1763073309944c4hgi4vw6",
       "name": "Lire 30 minutes",
       "icon": "📚",
       "color": "#f59e0b",
       "frequency": "daily",
-      "goal": 3,
-      "createdAt": "2025-11-02T01:36:00.000Z",
+      "goal": 2,
+      "createdAt": "2025-09-27T17:13:00.000Z",
       "reminder": null
     },
     {
-      "id": "1763035657532tfgbi5nx8",
+      "id": "1763073309944jr8n1sxdh",
       "name": "Méditer",
       "icon": "🧘",
       "color": "#ef4444",
       "frequency": "daily",
-      "goal": 1,
-      "createdAt": "2025-10-13T19:14:00.000Z",
+      "goal": 3,
+      "createdAt": "2025-09-29T00:03:00.000Z",
       "reminder": null
     },
     {
-      "id": "1763035657532a9g9ds6s5",
+      "id": "17630733099447gi2x7bh4",
       "name": "Écrire dans le journal",
       "icon": "✍️",
       "color": "#8b5cf6",
       "frequency": "daily",
-      "goal": 1,
-      "createdAt": "2025-10-12T14:43:00.000Z",
+      "goal": 2,
+      "createdAt": "2025-11-07T21:19:00.000Z",
       "reminder": null
     },
     {
-      "id": "1763035657532mbc30ajca",
+      "id": "17630733099441qpclta6f",
       "name": "Apprendre quelque chose de nouveau",
       "icon": "💧",
       "color": "#ec4899",
       "frequency": "daily",
       "goal": 1,
-      "createdAt": "2025-10-03T17:00:00.000Z",
+      "createdAt": "2025-09-29T11:13:00.000Z",
       "reminder": null
     },
     {
-      "id": "1763035657532wwlhmghev",
+      "id": "1763073309944n0hbsszyf",
       "name": "Faire le ménage",
       "icon": "🏃",
       "color": "#06b6d4",
-      "frequency": "daily",
-      "goal": 3,
-      "createdAt": "2025-09-21T09:07:00.000Z",
+      "frequency": "weekly",
+      "goal": 2,
+      "createdAt": "2025-11-03T03:23:00.000Z",
       "reminder": null
     },
     {
-      "id": "17630356575322cne7crlw",
+      "id": "1763073309944oisvejpe7",
       "name": "Appeler un proche",
       "icon": "📞",
       "color": "#84cc16",
-      "frequency": "daily",
-      "goal": 2,
-      "createdAt": "2025-11-08T00:17:00.000Z",
+      "frequency": "weekly",
+      "goal": 3,
+      "createdAt": "2025-10-02T00:38:00.000Z",
       "reminder": null
     }
   ],
   "habitCompletions": [
     {
       "id": 1,
-      "1763035657532w1fn6ashl": {
-        "2025-11-12": true,
-        "2025-11-11": true,
-        "2025-11-05": true,
-        "2025-11-04": true,
-        "2025-11-02": true,
-        "2025-10-30": true,
-        "2025-10-28": true,
-        "2025-10-25": true,
-        "2025-10-24": true,
-        "2025-10-23": true,
-        "2025-10-22": true,
-        "2025-10-21": true,
-        "2025-10-20": true,
-        "2025-10-19": true,
-        "2025-10-18": true,
-        "2025-10-16": true,
-        "2025-10-15": true
-      },
-      "17630356575322u6wzdz99": {
+      "1763073309944dntx4kgit": {
         "2025-11-13": true,
         "2025-11-12": true,
-        "2025-11-10": true,
-        "2025-11-07": true,
-        "2025-11-06": true,
-        "2025-11-05": true,
-        "2025-11-04": true,
-        "2025-11-03": true,
-        "2025-11-02": true,
-        "2025-11-01": true,
-        "2025-10-31": true,
-        "2025-10-30": true,
-        "2025-10-29": true,
-        "2025-10-26": true,
-        "2025-10-24": true,
-        "2025-10-23": true,
-        "2025-10-21": true,
-        "2025-10-20": true,
-        "2025-10-19": true,
-        "2025-10-17": true,
-        "2025-10-15": true
-      },
-      "17630356575329rp6sw9r9": {
-        "2025-11-13": true,
         "2025-11-11": true,
         "2025-11-10": true,
         "2025-11-08": true,
@@ -1112,51 +1192,38 @@
         "2025-11-05": true,
         "2025-11-04": true,
         "2025-11-03": true,
-        "2025-10-31": true,
-        "2025-10-30": true,
-        "2025-10-29": true,
-        "2025-10-28": true,
-        "2025-10-27": true,
-        "2025-10-26": true,
-        "2025-10-25": true,
-        "2025-10-21": true,
-        "2025-10-17": true,
-        "2025-10-16": true
-      },
-      "1763035657532tfgbi5nx8": {
-        "2025-11-13": true,
-        "2025-11-12": true,
-        "2025-11-10": true,
-        "2025-11-09": true,
-        "2025-11-07": true,
-        "2025-11-06": true,
-        "2025-11-05": true,
-        "2025-11-04": true,
-        "2025-11-03": true,
-        "2025-10-30": true,
-        "2025-10-29": true,
-        "2025-10-28": true,
-        "2025-10-27": true,
-        "2025-10-26": true,
-        "2025-10-24": true,
-        "2025-10-22": true,
-        "2025-10-21": true,
-        "2025-10-20": true,
-        "2025-10-19": true,
-        "2025-10-18": true,
-        "2025-10-17": true,
-        "2025-10-16": true,
-        "2025-10-15": true
-      },
-      "1763035657532a9g9ds6s5": {
-        "2025-11-13": true,
-        "2025-11-05": true,
-        "2025-11-04": true,
         "2025-11-02": true,
         "2025-11-01": true,
         "2025-10-31": true,
         "2025-10-30": true,
         "2025-10-28": true,
+        "2025-10-27": true,
+        "2025-10-26": true,
+        "2025-10-25": true,
+        "2025-10-24": true,
+        "2025-10-23": true,
+        "2025-10-22": true,
+        "2025-10-21": true,
+        "2025-10-20": true,
+        "2025-10-18": true,
+        "2025-10-17": true,
+        "2025-10-16": true,
+        "2025-10-15": true
+      },
+      "17630733099449h79gqa8x": {
+        "2025-11-13": true,
+        "2025-11-12": true,
+        "2025-11-11": true,
+        "2025-11-09": true,
+        "2025-11-08": true,
+        "2025-11-07": true,
+        "2025-11-06": true,
+        "2025-11-05": true,
+        "2025-11-04": true,
+        "2025-10-31": true,
+        "2025-10-29": true,
+        "2025-10-28": true,
+        "2025-10-27": true,
         "2025-10-26": true,
         "2025-10-25": true,
         "2025-10-24": true,
@@ -1165,60 +1232,120 @@
         "2025-10-20": true,
         "2025-10-19": true,
         "2025-10-18": true,
-        "2025-10-16": true,
+        "2025-10-17": true,
         "2025-10-15": true
       },
-      "1763035657532mbc30ajca": {
+      "1763073309944c4hgi4vw6": {
         "2025-11-13": true,
         "2025-11-12": true,
         "2025-11-11": true,
         "2025-11-10": true,
         "2025-11-09": true,
         "2025-11-08": true,
+        "2025-11-07": true,
         "2025-11-06": true,
-        "2025-11-05": true,
         "2025-11-04": true,
-        "2025-11-03": true,
-        "2025-11-02": true,
         "2025-11-01": true,
         "2025-10-31": true,
         "2025-10-30": true,
         "2025-10-29": true,
         "2025-10-28": true,
         "2025-10-27": true,
-        "2025-10-26": true,
+        "2025-10-25": true,
         "2025-10-24": true,
+        "2025-10-23": true,
         "2025-10-22": true,
-        "2025-10-20": true,
-        "2025-10-17": true,
-        "2025-10-16": true,
-        "2025-10-15": true
+        "2025-10-19": true,
+        "2025-10-17": true
       },
-      "1763035657532wwlhmghev": {
+      "1763073309944jr8n1sxdh": {
+        "2025-11-13": true,
         "2025-11-12": true,
         "2025-11-09": true,
         "2025-11-08": true,
+        "2025-11-07": true,
+        "2025-11-06": true,
         "2025-11-04": true,
         "2025-11-03": true,
         "2025-11-02": true,
         "2025-11-01": true,
-        "2025-10-31": true,
-        "2025-10-30": true,
-        "2025-10-29": true,
         "2025-10-28": true,
+        "2025-10-27": true,
         "2025-10-26": true,
+        "2025-10-25": true,
+        "2025-10-24": true,
         "2025-10-21": true,
         "2025-10-20": true,
         "2025-10-19": true,
+        "2025-10-18": true,
+        "2025-10-17": true,
+        "2025-10-16": true,
         "2025-10-15": true
       },
-      "17630356575322cne7crlw": {
+      "17630733099447gi2x7bh4": {
+        "2025-11-13": true,
+        "2025-11-11": true,
+        "2025-11-08": true,
+        "2025-11-06": true,
+        "2025-11-05": true,
+        "2025-11-04": true,
+        "2025-11-03": true,
+        "2025-11-02": true,
+        "2025-11-01": true,
+        "2025-10-29": true,
+        "2025-10-28": true,
+        "2025-10-27": true,
+        "2025-10-25": true,
+        "2025-10-24": true,
+        "2025-10-23": true,
+        "2025-10-22": true,
+        "2025-10-20": true,
+        "2025-10-18": true,
+        "2025-10-15": true
+      },
+      "17630733099441qpclta6f": {
+        "2025-11-13": true,
+        "2025-11-12": true,
+        "2025-11-11": true,
+        "2025-11-10": true,
+        "2025-11-09": true,
+        "2025-11-08": true,
         "2025-11-07": true,
         "2025-11-06": true,
         "2025-11-05": true,
+        "2025-11-04": true,
+        "2025-11-02": true,
+        "2025-10-31": true,
+        "2025-10-28": true,
+        "2025-10-27": true,
+        "2025-10-26": true,
+        "2025-10-25": true,
+        "2025-10-24": true,
+        "2025-10-22": true,
+        "2025-10-21": true,
+        "2025-10-20": true,
+        "2025-10-18": true,
+        "2025-10-17": true,
+        "2025-10-16": true,
+        "2025-10-15": true
+      },
+      "1763073309944n0hbsszyf": {
+        "2025-11-13": true,
+        "2025-11-12": true,
+        "2025-11-11": true,
+        "2025-11-10": true,
+        "2025-11-09": true,
+        "2025-11-08": true,
+        "2025-11-07": true,
+        "2025-11-06": true,
+        "2025-11-05": true,
+        "2025-11-03": true,
         "2025-11-02": true,
         "2025-11-01": true,
         "2025-10-30": true,
+        "2025-10-29": true,
+        "2025-10-28": true,
+        "2025-10-27": true,
         "2025-10-26": true,
         "2025-10-25": true,
         "2025-10-23": true,
@@ -1227,347 +1354,353 @@
         "2025-10-19": true,
         "2025-10-18": true,
         "2025-10-17": true,
+        "2025-10-15": true
+      },
+      "1763073309944oisvejpe7": {
+        "2025-11-12": true,
+        "2025-11-11": true,
+        "2025-11-09": true,
+        "2025-11-08": true,
+        "2025-11-07": true,
+        "2025-11-06": true,
+        "2025-11-04": true,
+        "2025-11-03": true,
+        "2025-11-02": true,
+        "2025-11-01": true,
+        "2025-10-30": true,
+        "2025-10-28": true,
+        "2025-10-25": true,
+        "2025-10-24": true,
+        "2025-10-23": true,
+        "2025-10-22": true,
+        "2025-10-20": true,
+        "2025-10-19": true,
+        "2025-10-18": true,
+        "2025-10-17": true,
         "2025-10-16": true,
-        "2025-10-15": true,
-        "2025-11-08": false
+        "2025-10-15": true
       }
     }
   ],
   "timeEntries": [
     {
-      "id": "17630356575330vv8fxqqs",
-      "project": "Travail",
-      "description": "Apprentissage React",
-      "startTime": "2025-10-27T16:23:00.000Z",
-      "endTime": "2025-10-27T18:01:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533zg5p5c62b",
-      "project": "Projet React",
-      "description": "Tests",
-      "startTime": "2025-11-12T13:08:00.000Z",
-      "endTime": "2025-11-12T15:47:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533oidx9el3r",
-      "project": "Projet React",
-      "description": "Réunion d'équipe",
-      "startTime": "2025-11-07T11:37:00.000Z",
-      "endTime": "2025-11-07T14:39:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "17630356575335a1kl3d0f",
-      "project": "Travail",
-      "description": "Design",
-      "startTime": "2025-11-07T00:30:00.000Z",
-      "endTime": "2025-11-07T03:13:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533txmmzlnio",
-      "project": "Apprentissage",
-      "description": "Tests",
-      "startTime": "2025-10-28T21:13:00.000Z",
-      "endTime": "2025-10-28T23:15:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533zw5ja71j2",
-      "project": "Projet React",
-      "description": "Code review",
-      "startTime": "2025-11-01T01:51:00.000Z",
-      "endTime": "2025-11-01T04:12:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "17630356575333y3xn2pqt",
-      "project": "Apprentissage",
-      "description": "Apprentissage React",
-      "startTime": "2025-11-02T17:42:00.000Z",
-      "endTime": "2025-11-02T18:45:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533ggcfn49kx",
+      "id": "176307330994586zwycqva",
       "project": "Personnel",
-      "description": "Tests",
-      "startTime": "2025-10-23T12:47:00.000Z",
-      "endTime": "2025-10-23T14:14:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533vku48gt4f",
-      "project": "Projet React",
-      "description": "Apprentissage React",
-      "startTime": "2025-11-03T23:28:00.000Z",
-      "endTime": "2025-11-04T01:22:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "176303565753312srf3wvp",
-      "project": "Personnel",
-      "description": "Tests",
-      "startTime": "2025-10-22T19:13:00.000Z",
-      "endTime": "2025-10-22T21:53:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533rfmtmpgih",
-      "project": "Personnel",
-      "description": "Apprentissage React",
-      "startTime": "2025-11-13T23:26:00.000Z",
-      "endTime": "2025-11-14T02:05:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533bvh1vw596",
-      "project": "Réunions",
-      "description": "Tests",
-      "startTime": "2025-11-07T20:42:00.000Z",
-      "endTime": "2025-11-07T23:56:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533svg8s8tjv",
-      "project": "Réunions",
       "description": "Documentation",
-      "startTime": "2025-10-27T23:07:00.000Z",
-      "endTime": "2025-10-28T00:30:00.000Z",
+      "startTime": "2025-10-30T16:06:00.000Z",
+      "endTime": "2025-10-30T16:37:00.000Z",
       "tags": []
     },
     {
-      "id": "1763035657533xuztlhp95",
-      "project": "Travail",
+      "id": "1763073309945w71sjz33d",
+      "project": "Apprentissage",
       "description": "Réunion d'équipe",
-      "startTime": "2025-11-12T15:45:00.000Z",
-      "endTime": "2025-11-12T16:21:00.000Z",
+      "startTime": "2025-11-03T20:24:00.000Z",
+      "endTime": "2025-11-03T21:02:00.000Z",
       "tags": []
     },
     {
-      "id": "1763035657533by0h4r78r",
-      "project": "Personnel",
-      "description": "Tests",
-      "startTime": "2025-10-28T15:01:00.000Z",
-      "endTime": "2025-10-28T16:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533utqlafxbc",
-      "project": "Réunions",
-      "description": "Design",
-      "startTime": "2025-10-29T05:29:00.000Z",
-      "endTime": "2025-10-29T05:56:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533i6zx9ghga",
-      "project": "Personnel",
-      "description": "Design",
-      "startTime": "2025-11-04T17:50:00.000Z",
-      "endTime": "2025-11-04T19:50:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533i2b0qj2vo",
-      "project": "Personnel",
-      "description": "Développement frontend",
-      "startTime": "2025-11-03T17:23:00.000Z",
-      "endTime": "2025-11-03T17:59:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533jdl46pk54",
-      "project": "Travail",
-      "description": "Développement frontend",
-      "startTime": "2025-11-09T14:57:00.000Z",
-      "endTime": "2025-11-09T15:17:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533izfxcreh7",
-      "project": "Apprentissage",
-      "description": "Tests",
-      "startTime": "2025-10-31T03:41:00.000Z",
-      "endTime": "2025-10-31T04:34:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533kcdb2klwr",
-      "project": "Réunions",
-      "description": "Code review",
-      "startTime": "2025-11-10T17:41:00.000Z",
-      "endTime": "2025-11-10T19:13:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533t4ro6wt3l",
-      "project": "Réunions",
-      "description": "Code review",
-      "startTime": "2025-10-31T22:10:00.000Z",
-      "endTime": "2025-10-31T23:55:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533haeieh0ss",
-      "project": "Apprentissage",
-      "description": "Développement frontend",
-      "startTime": "2025-11-06T03:52:00.000Z",
-      "endTime": "2025-11-06T05:23:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533h2efdwqm5",
-      "project": "Travail",
-      "description": "Développement frontend",
-      "startTime": "2025-11-08T00:37:00.000Z",
-      "endTime": "2025-11-08T02:14:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533vl6gcugnn",
+      "id": "17630733099450awpsmq4v",
       "project": "Projet React",
-      "description": "Documentation",
-      "startTime": "2025-11-06T03:57:00.000Z",
-      "endTime": "2025-11-06T05:14:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533thmauvi1d",
-      "project": "Travail",
       "description": "Tests",
-      "startTime": "2025-10-21T14:59:00.000Z",
-      "endTime": "2025-10-21T16:10:00.000Z",
+      "startTime": "2025-11-01T15:04:00.000Z",
+      "endTime": "2025-11-01T15:54:00.000Z",
       "tags": []
     },
     {
-      "id": "1763035657533m1tyuz0aa",
-      "project": "Projet React",
-      "description": "Réunion d'équipe",
-      "startTime": "2025-10-21T16:43:00.000Z",
-      "endTime": "2025-10-21T18:34:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533tn3sd4yfp",
-      "project": "Apprentissage",
-      "description": "Développement frontend",
-      "startTime": "2025-11-12T11:07:00.000Z",
-      "endTime": "2025-11-12T13:03:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533kg5ezles4",
-      "project": "Réunions",
-      "description": "Design",
-      "startTime": "2025-10-29T22:55:00.000Z",
-      "endTime": "2025-10-29T23:49:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533tbf2ei414",
-      "project": "Personnel",
-      "description": "Design",
-      "startTime": "2025-10-18T12:47:00.000Z",
-      "endTime": "2025-10-18T15:37:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1763035657533pvwg3dqrl",
+      "id": "1763073309945tns68a68j",
       "project": "Personnel",
       "description": "Code review",
-      "startTime": "2025-10-24T05:25:00.000Z",
-      "endTime": "2025-10-24T07:17:00.000Z",
+      "startTime": "2025-11-05T13:50:00.000Z",
+      "endTime": "2025-11-05T15:29:00.000Z",
       "tags": []
     },
     {
-      "id": "1763035657533ygw20baj1",
-      "project": "Projet React",
+      "id": "17630733099454iiu1cz96",
+      "project": "Apprentissage",
       "description": "Design",
-      "startTime": "2025-11-12T07:44:00.000Z",
-      "endTime": "2025-11-12T08:49:00.000Z",
+      "startTime": "2025-11-01T03:57:00.000Z",
+      "endTime": "2025-11-01T07:03:00.000Z",
       "tags": []
     },
     {
-      "id": "1763035657533qtz2ua8pn",
+      "id": "1763073309945hnmqy6mnu",
       "project": "Réunions",
-      "description": "Réunion d'équipe",
-      "startTime": "2025-10-17T15:26:00.000Z",
-      "endTime": "2025-10-17T17:53:00.000Z",
+      "description": "Apprentissage React",
+      "startTime": "2025-11-09T13:40:00.000Z",
+      "endTime": "2025-11-09T14:45:00.000Z",
       "tags": []
     },
     {
-      "id": "1763035657533v4xvpoxgy",
+      "id": "17630733099452smk13hid",
+      "project": "Projet React",
+      "description": "Code review",
+      "startTime": "2025-10-29T21:33:00.000Z",
+      "endTime": "2025-10-29T23:55:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309945jk2egmk3k",
+      "project": "Apprentissage",
+      "description": "Apprentissage React",
+      "startTime": "2025-10-19T07:17:00.000Z",
+      "endTime": "2025-10-19T07:54:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309945ik2bh13jn",
+      "project": "Apprentissage",
+      "description": "Apprentissage React",
+      "startTime": "2025-11-05T21:23:00.000Z",
+      "endTime": "2025-11-05T23:43:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309945xugyze71k",
       "project": "Personnel",
-      "description": "Design",
-      "startTime": "2025-10-30T09:32:00.000Z",
-      "endTime": "2025-10-30T10:57:00.000Z",
+      "description": "Développement frontend",
+      "startTime": "2025-10-25T15:04:00.000Z",
+      "endTime": "2025-10-25T15:21:00.000Z",
       "tags": []
     },
     {
-      "id": "1763035657533actvcm4dk",
+      "id": "1763073309945r9bugnj6r",
+      "project": "Projet React",
+      "description": "Développement frontend",
+      "startTime": "2025-10-17T16:25:00.000Z",
+      "endTime": "2025-10-17T16:48:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309945bxq9rxi5c",
+      "project": "Travail",
+      "description": "Code review",
+      "startTime": "2025-10-18T21:42:00.000Z",
+      "endTime": "2025-10-18T22:45:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309945cpc5s2xhb",
+      "project": "Apprentissage",
+      "description": "Apprentissage React",
+      "startTime": "2025-10-17T23:45:00.000Z",
+      "endTime": "2025-10-18T01:44:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309945akwhs22tj",
+      "project": "Travail",
+      "description": "Apprentissage React",
+      "startTime": "2025-10-29T02:01:00.000Z",
+      "endTime": "2025-10-29T05:14:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309945p3zx7j2m1",
       "project": "Projet React",
       "description": "Apprentissage React",
-      "startTime": "2025-10-22T12:09:00.000Z",
-      "endTime": "2025-10-22T14:32:00.000Z",
+      "startTime": "2025-10-28T07:41:00.000Z",
+      "endTime": "2025-10-28T08:15:00.000Z",
       "tags": []
     },
     {
-      "id": "1763035657533iacvh4w6w",
-      "project": "Personnel",
-      "description": "Apprentissage React",
-      "startTime": "2025-10-26T20:09:00.000Z",
-      "endTime": "2025-10-26T23:06:00.000Z",
+      "id": "1763073309945gzeznt52q",
+      "project": "Réunions",
+      "description": "Développement frontend",
+      "startTime": "2025-11-04T22:36:00.000Z",
+      "endTime": "2025-11-04T23:41:00.000Z",
       "tags": []
     },
     {
-      "id": "1763035657533pkcbqcjcl",
-      "project": "Travail",
+      "id": "17630733099455pgizz4jt",
+      "project": "Projet React",
+      "description": "Tests",
+      "startTime": "2025-11-09T22:03:00.000Z",
+      "endTime": "2025-11-09T23:51:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309945uc3ykqhes",
+      "project": "Apprentissage",
       "description": "Documentation",
-      "startTime": "2025-11-01T17:30:00.000Z",
-      "endTime": "2025-11-01T20:17:00.000Z",
+      "startTime": "2025-10-25T16:17:00.000Z",
+      "endTime": "2025-10-25T17:01:00.000Z",
       "tags": []
     },
     {
-      "id": "176303565753386hrqjtgq",
+      "id": "1763073309946yis0ay5g6",
       "project": "Personnel",
       "description": "Réunion d'équipe",
-      "startTime": "2025-10-27T17:57:00.000Z",
-      "endTime": "2025-10-27T18:30:00.000Z",
+      "startTime": "2025-10-19T11:48:00.000Z",
+      "endTime": "2025-10-19T12:03:00.000Z",
       "tags": []
     },
     {
-      "id": "1763035657533b6xnms3o0",
+      "id": "17630733099462kdnnfhde",
+      "project": "Réunions",
+      "description": "Documentation",
+      "startTime": "2025-10-27T06:37:00.000Z",
+      "endTime": "2025-10-27T08:51:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309946chmq7bltl",
+      "project": "Travail",
+      "description": "Tests",
+      "startTime": "2025-10-25T08:23:00.000Z",
+      "endTime": "2025-10-25T09:48:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "17630733099465tyvv8fun",
+      "project": "Apprentissage",
+      "description": "Design",
+      "startTime": "2025-10-25T12:47:00.000Z",
+      "endTime": "2025-10-25T15:12:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309946tedrluwy9",
+      "project": "Apprentissage",
+      "description": "Design",
+      "startTime": "2025-11-06T07:25:00.000Z",
+      "endTime": "2025-11-06T08:17:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "17630733099460yeebjmtj",
       "project": "Projet React",
       "description": "Design",
-      "startTime": "2025-10-15T15:55:00.000Z",
-      "endTime": "2025-10-15T17:30:00.000Z",
+      "startTime": "2025-11-04T02:49:00.000Z",
+      "endTime": "2025-11-04T05:46:00.000Z",
       "tags": []
     },
     {
-      "id": "1763035657533q8mubtfra",
-      "project": "Apprentissage",
-      "description": "Documentation",
-      "startTime": "2025-10-15T16:42:00.000Z",
-      "endTime": "2025-10-15T17:22:00.000Z",
+      "id": "176307330994656k6jb8jd",
+      "project": "Projet React",
+      "description": "Design",
+      "startTime": "2025-11-08T12:15:00.000Z",
+      "endTime": "2025-11-08T15:29:00.000Z",
       "tags": []
     },
     {
-      "id": "1763038966132",
-      "project": "Apprentissage",
-      "description": "Apprendre ML et FastAPI",
-      "startTime": "2025-11-13T13:02:46.132Z",
-      "endTime": "2025-11-13T13:02:54.294Z",
+      "id": "1763073309946fd8xuz35y",
+      "project": "Projet React",
+      "description": "Réunion d'équipe",
+      "startTime": "2025-11-01T10:29:00.000Z",
+      "endTime": "2025-11-01T11:11:00.000Z",
       "tags": []
     },
     {
-      "id": "1763060288823",
+      "id": "1763073309946iua5yaagr",
+      "project": "Personnel",
+      "description": "Tests",
+      "startTime": "2025-11-13T17:20:00.000Z",
+      "endTime": "2025-11-13T19:02:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "17630733099465wbgswlab",
+      "project": "Réunions",
+      "description": "Tests",
+      "startTime": "2025-11-04T02:51:00.000Z",
+      "endTime": "2025-11-04T05:57:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309946w7jrrp2ho",
+      "project": "Projet React",
+      "description": "Développement frontend",
+      "startTime": "2025-10-23T03:08:00.000Z",
+      "endTime": "2025-10-23T06:03:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309946eyhnpj200",
+      "project": "Personnel",
+      "description": "Tests",
+      "startTime": "2025-10-19T01:07:00.000Z",
+      "endTime": "2025-10-19T02:40:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309946f2vxb68it",
+      "project": "Personnel",
+      "description": "Design",
+      "startTime": "2025-10-15T17:29:00.000Z",
+      "endTime": "2025-10-15T20:10:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309946rkadbvtv8",
+      "project": "Projet React",
+      "description": "Apprentissage React",
+      "startTime": "2025-10-23T22:41:00.000Z",
+      "endTime": "2025-10-24T01:22:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309946154m1j24z",
       "project": "Travail",
-      "description": "J'apprends Flutter",
-      "startTime": "2025-11-13T18:58:08.823Z",
-      "endTime": "2025-11-13T18:58:35.390Z",
+      "description": "Tests",
+      "startTime": "2025-11-02T11:03:00.000Z",
+      "endTime": "2025-11-02T12:18:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "17630733099461vu35xms4",
+      "project": "Apprentissage",
+      "description": "Code review",
+      "startTime": "2025-10-23T09:16:00.000Z",
+      "endTime": "2025-10-23T10:17:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "17630733099469uvm3u5mq",
+      "project": "Travail",
+      "description": "Documentation",
+      "startTime": "2025-10-27T00:46:00.000Z",
+      "endTime": "2025-10-27T02:35:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309946m0rihvh2s",
+      "project": "Projet React",
+      "description": "Développement frontend",
+      "startTime": "2025-10-23T04:38:00.000Z",
+      "endTime": "2025-10-23T07:17:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309946raw4v464w",
+      "project": "Personnel",
+      "description": "Réunion d'équipe",
+      "startTime": "2025-10-20T11:40:00.000Z",
+      "endTime": "2025-10-20T12:23:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309946vagh9c44l",
+      "project": "Personnel",
+      "description": "Tests",
+      "startTime": "2025-11-06T19:25:00.000Z",
+      "endTime": "2025-11-06T20:16:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309946efre04gag",
+      "project": "Personnel",
+      "description": "Code review",
+      "startTime": "2025-10-16T16:09:00.000Z",
+      "endTime": "2025-10-16T17:43:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1763073309946pvxie1sgp",
+      "project": "Apprentissage",
+      "description": "Design",
+      "startTime": "2025-10-20T14:16:00.000Z",
+      "endTime": "2025-10-20T17:28:00.000Z",
       "tags": []
     }
   ],
